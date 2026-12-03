@@ -1,4 +1,6 @@
 {
+  "outputDirectory": "public",
+  "buildCommand": null,
   "rewrites": [
     {
       "source": "/hoi-an/:path*",
